@@ -1,7 +1,7 @@
 /*!
  * @name [兔]网易云音乐
  * @description [兔]网易云音乐
- * @version v1.0.1
+ * @version v1.0.2
  * @author codex
  * @key csp_netease_tu
  */
